@@ -22,7 +22,7 @@ layout: home
   </a>
   <a class="focus-card" href="{{ '/research/agentic-security-governance-gap/' | relative_url }}">
     <h3>Agentic Security</h3>
-    <p>A deterministic compliance gate for AI agents — judging the real consequence of a proposed action against hard, auditable invariants, before it executes, with no session history required to catch what matters.</p>
+    <p>A security AI that's a model, not an agent — a deterministic, auditable rule layer judging the real consequence of a proposed action against hard invariants, before it executes, with no session history required to catch what matters.</p>
     <span class="focus-tag">Anubis</span>
   </a>
   <a class="focus-card" href="{{ '/research/transparency-is-the-trust-variable/' | relative_url }}">
