@@ -13,6 +13,8 @@ NARVI is an applied-AI company — agent orchestration, AI safety engineering, a
 
 **Anubis** is NARVI's agentic-security product — a stateless, deterministic compliance gate that judges whether a proposed AI-agent action is allowed to execute, by checking its real consequence against hard, auditable rules rather than trusting the action's stated intent. It's built to wrap any agentic system, not just NARVI's own.
 
+**Allotrope LLC** is NARVI's commercial subsidiary — the entity that actually sells and operates NARVI's products, licensing them from NARVI rather than owning the underlying IP outright. Anubis, sold through Allotrope, is NARVI's first real product on the market, live today on [RapidAPI](https://rapidapi.com/Akeimjoseph24/api/anubis). Direct purchase through this site is a coming-soon feature, not available yet.
+
 NARVI also owns SFT Command LLC's history — a financial platform for independent RIAs. Eight months of direct outreach to fiduciary buyers never converted to a sale, so that product was stopped; the entity itself didn't dissolve, it was renamed and became NARVI LLC. That outcome taught something specific and durable: Akeim is a technical builder, not a salesperson — which is exactly why NARVI is now looking for a cofounder with real sales experience, not a second engineer.
 
 NARVI was built independently at first, while the architecture and the portfolio were being proven out on their own merits. That phase is over. NARVI is being built now to take real investment and grow.

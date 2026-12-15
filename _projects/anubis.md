@@ -15,7 +15,9 @@ It deliberately never tracks session history. A violation is caught by the resul
 
 - **Deterministic rule layer** — 8 invariants covering persona-identity checks, training-corpus publication gating, confidence-score validity, internal-database scope-change gating, sensitivity reclassification, repeated login-failure escalation, distributed credential-stuffing detection across resources, and honest confidence-gap admission.
 - **Advisory classifier** — trained on real logged decisions, flags disagreement or low confidence for human review, closing a feedback loop toward future invariants. It observes; it does not decide.
-- **Live, enforced** — deployed in production, listed in RapidAPI's Cybersecurity category, running with binding (not shadow-mode) decisions.
+- **Live, enforced** — deployed in production, [listed in RapidAPI's Cybersecurity category](https://rapidapi.com/Akeimjoseph24/api/anubis), sold through Allotrope LLC, running with binding (not shadow-mode) decisions.
 - **Separate by design** — its own repository, its own training pipeline, a portable trust layer meant to wrap any agentic system, not just this house's own.
 
 Today's Anubis renders a verdict and logs it — it doesn't yet block anything itself, by design of a plain decision API. Closing that gap is the next phase: automatic enforcement inside a caller's own pipeline, then an inline-proxy mode where Anubis can itself stop a request, then scoped, audited direct remediation. This is phase one toward a system that genuinely acts as an autonomous security guard, not the finished form of one.
+
+Anubis is real and live today — the actual way to use it right now is [its RapidAPI listing](https://rapidapi.com/Akeimjoseph24/api/anubis). Direct sign-up and payment through this site is a coming-soon feature, not something you can do here yet.
